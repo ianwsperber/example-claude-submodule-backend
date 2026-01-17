@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+.env.*
+secret.txt
+*.secret
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
